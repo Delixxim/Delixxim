@@ -2,7 +2,21 @@
 
 ## `>_` Oi, eu sou o Guilherme.
 
-Desenvolvo aplicações web de ponta a ponta, das APIs em **Python** às interfaces em **JavaScript**.
+Sou desenvolvedor full stack. Crio APIs com **Python e Flask** e interfaces com **JavaScript**. Uso filas para executar tarefas demoradas, como a indexação de documentos, sem bloquear a interface.
+
+No **SQL Server**, escrevo migrações, investigo consultas lentas e ajusto índices. Em produção, acompanho deploys em **Linux** e uso os logs dos serviços para diagnosticar falhas.
+
+Também desenvolvo aplicações que respondem a perguntas com base em documentos. Uso busca semântica com **Pinecone** para selecionar os trechos que servem de contexto ao modelo de linguagem (RAG). Ao avaliar o resultado, verifico se a busca encontrou os trechos certos e se eles sustentam a resposta.
+
+### `>_` Stack
+
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Desenvolvimento web | Python, Flask, JavaScript, Jinja, HTML e CSS |
+| Dados e armazenamento | SQL Server, SQLAlchemy e Azure Blob Storage |
+| Infraestrutura | Linux, Nginx, Gunicorn, systemd e Docker |
+| IA e busca | API da OpenAI, Pinecone, embeddings e RAG |
+| Testes e versionamento | pytest, `node:test`, Git e GitHub |
 
 <p>
   <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" width="40" height="40" alt="Python"></a>&nbsp;&nbsp;
