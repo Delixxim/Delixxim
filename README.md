@@ -1,12 +1,10 @@
 ![Delixxim em uma paisagem urbana de anime ao anoitecer](./assets/delixxim-anime.png)
 
-## `>_Oi, eu sou o Guilherme.
+### >_ Engenharia & Arquitetura
 
-Desenvolvedor Full Stack focado em backend com **Python/Flask**, **SQL Server** e aplicações de **IA (RAG)** em produção.
-
-- **Backend & Assincronismo:** Construção de APIs com Python e Flask, interfaces em JavaScript e processamento em filas para tarefas pesadas (como indexação de documentos).
-- **Banco de Dados & Produção:** Escrita de migrações, otimização de queries lentas e índices no SQL Server, além de acompanhamento de deploys em Linux e troubleshooting via logs.
-- **IA Aplicada (RAG):** Desenvolvimento de sistemas de busca semântica e Q&A sobre documentos usando OpenAI API e Pinecone, com foco em avaliação de recuperação de contexto e qualidade das respostas.
+- **Modularização & Infra:** Quebra de monólito Python em serviços modulares com Flask, containerização com Docker e operação em VPS Linux.
+- **Sistemas de IA (RAG):** Pipelines assíncronos de ingestão e indexação de documentos, busca vetorial no Pinecone e avaliação de precisão em respostas de LLMs.
+- **Performance de Dados:** Tuning de queries críticas, estratégia de índices e migrações em SQL Server.
 
 ### `>_` Stack
 
