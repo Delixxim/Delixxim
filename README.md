@@ -1,6 +1,6 @@
 ![Delixxim em uma paisagem urbana de anime ao anoitecer](./assets/delixxim-anime.png)
 
-### >_ Engenharia & Arquitetura
+### `>_` Engenharia & Arquitetura
 
 - **Modularização & Infra:** Quebra de monólito Python em serviços modulares com Flask, containerização com Docker e operação em VPS Linux.
 - **Sistemas de IA (RAG):** Pipelines assíncronos de ingestão e indexação de documentos, busca vetorial no Pinecone e avaliação de precisão em respostas de LLMs.
