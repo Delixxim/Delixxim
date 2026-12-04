@@ -13,7 +13,7 @@
 | Desenvolvimento web | Python, Flask, JavaScript, Jinja, HTML e CSS |
 | Dados e armazenamento | SQL Server, SQLAlchemy e Azure Blob Storage |
 | Infraestrutura | Linux, Nginx, Gunicorn, systemd e Docker |
-| IA e busca | API da OpenAI, Pinecone, embeddings e RAG |
+| IA e busca | API IA, DB Vetorial, embeddings e RAG |
 | Testes e versionamento | pytest, `node:test`, Git e GitHub |
 
 <p>
