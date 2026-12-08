@@ -2,9 +2,7 @@
 
 ## `>_` Hey, I'm Guilherme.
 
-I'm a software developer from Brazil. I build web applications with **Python** and **JavaScript**, and I like following a feature all the way from the first API endpoint to how it behaves in production.
-
-I enjoy figuring out why things slow down, whether it's a SQL query or a background job. I also work with language models and semantic search, where I test whether changes to retrieval actually improve the answers.
+I'm a **Brazilian full-stack developer**. I build web applications with **Python** and **JavaScript**, and I'm interested in software architecture, infrastructure, and AI.
 
 ### `>_` Engineering & Architecture
 
