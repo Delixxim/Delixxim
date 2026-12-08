@@ -1,4 +1,4 @@
-![Delixxim overlooking an anime cityscape at dusk](./assets/delixxim-anime.png)
+![Delixxim overlooking an anime cityscape at dusk](./assets/anime-cityscape.png)
 
 ### `>_` Engineering & Architecture
 
