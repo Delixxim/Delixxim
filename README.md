@@ -1,26 +1,26 @@
-![Delixxim em uma paisagem urbana de anime ao anoitecer](./assets/delixxim-anime.png)
+![Delixxim overlooking an anime cityscape at dusk](./assets/delixxim-anime.png)
 
-### `>_` Engenharia & Arquitetura
+### `>_` Engineering & Architecture
 
-- **Modularização & Infra:** Quebra de monólito Python em serviços modulares com Flask, containerização com Docker e operação em VPS Linux.
-- **Sistemas de IA (RAG):** Pipelines assíncronos de ingestão e indexação de documentos, busca vetorial no Pinecone e avaliação de precisão em respostas de LLMs.
-- **Performance de Dados:** Tuning de queries críticas, estratégia de índices e migrações em SQL Server.
+- **Architecture & infrastructure** — Breaking up a Python monolith into modular Flask services, containerizing them with Docker, and running them on Linux virtual private servers.
+- **AI systems & retrieval-augmented generation (RAG)** — Building asynchronous ingestion and indexing pipelines, running vector searches with Pinecone, and evaluating the accuracy of language model responses.
+- **Database performance** — Tuning critical SQL Server queries, designing indexes, and managing schema migrations.
 
-### `>_` Stack
+### `>_` Tech Stack
 
-| Área | Tecnologias e práticas |
+| Area | Technologies and practices |
 | --- | --- |
-| Desenvolvimento web | Python, Flask, JavaScript, Jinja, HTML e CSS |
-| Dados e armazenamento | SQL Server, SQLAlchemy e Azure Blob Storage |
-| Infraestrutura | Linux, Nginx, Gunicorn, systemd e Docker |
-| IA e busca | API IA, DB Vetorial, embeddings e RAG |
-| Testes e versionamento | pytest, `node:test`, Git e GitHub |
+| Web development | Python, Flask, JavaScript, Jinja, HTML, and CSS |
+| Data and storage | SQL Server, SQLAlchemy, and Azure Blob Storage |
+| Infrastructure | Linux, Nginx, Gunicorn, systemd, and Docker |
+| AI and search | AI APIs, vector databases, embeddings, and RAG |
+| Testing and version control | pytest, `node:test`, Git, and GitHub |
 
 <p>
   <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" width="40" height="40" alt="Python"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"></a>
 </p>
 
-## `>_` Estatísticas
+## `>_` GitHub Stats
 
-<img width="100%" alt="Estatísticas de Delixxim no GitHub: total de contribuições, sequência atual e maior sequência em dias" src="https://streak-stats.demolab.com/?user=Delixxim&amp;locale=pt_BR&amp;background=191B35&amp;hide_border=true&amp;stroke=565477&amp;ring=FF846B&amp;fire=FFAE83&amp;currStreakNum=FFF0D2&amp;sideNums=FFF0D2&amp;currStreakLabel=FFAE83&amp;sideLabels=E2DDF5&amp;dates=C7BDD9&amp;card_width=850">
+<img width="100%" alt="GitHub activity for Delixxim, including total contributions, current streak, and longest streak" src="https://streak-stats.demolab.com/?user=Delixxim&amp;locale=en&amp;background=191B35&amp;hide_border=true&amp;stroke=565477&amp;ring=FF846B&amp;fire=FFAE83&amp;currStreakNum=FFF0D2&amp;sideNums=FFF0D2&amp;currStreakLabel=FFAE83&amp;sideLabels=E2DDF5&amp;dates=C7BDD9&amp;card_width=850">
