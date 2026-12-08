@@ -1,5 +1,11 @@
 ![Delixxim overlooking an anime cityscape at dusk](./assets/anime-cityscape.png)
 
+## `>_` Hey, I'm Guilherme.
+
+I'm a software developer from Brazil. I build web applications with **Python** and **JavaScript**, and I like following a feature all the way from the first API endpoint to how it behaves in production.
+
+I enjoy figuring out why things slow down, whether it's a SQL query or a background job. I also work with language models and semantic search, where I test whether changes to retrieval actually improve the answers.
+
 ### `>_` Engineering & Architecture
 
 - **Architecture & infrastructure** — Breaking up a Python monolith into modular Flask services, containerizing them with Docker, and running them on Linux virtual private servers.
